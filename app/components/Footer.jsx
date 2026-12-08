@@ -231,12 +231,12 @@ export default function Footer() {
   />
 
   <a
-    href="https://slingverse.in"
+    href="https://jaiportfolio.online/"
     target="_blank"
     rel="noopener noreferrer"
     className="transition-colors duration-300 hover:text-[#fdbb00]"
   >
-    Slingverse
+    Ajay Kr. Prasad
   </a>
 </div>
 

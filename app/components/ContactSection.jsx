@@ -101,10 +101,10 @@ export default function ContactSection() {
               <div>
                 <h4 className="text-[16px] font-bold uppercase tracking-wider text-[#fdbb00]">Contact</h4>
                 <a
-                    href="tel:+919748088819"
+                    href="tel:+91 70443 99907"
                     className="mt-3 inline-block text-sm font-semibold tracking-wide text-[#fff] transition hover:text-[#fdbb00]"
                   >
-                    +91 9748088819
+                    +91  70443 99907
                   </a>
                   <br />
                   <a

@@ -114,10 +114,10 @@ export default function Header() {
                 <li className="secondary flex items-center">
                   <a
                     className="flex items-center gap-2 whitespace-nowrap font-bold text-[15px] text-[#fff] transition hover:text-[#244584]"
-                    href="tel:+919748088819"
+                    href="tel:+91 70443 99907"
                   >
                     <FaPhone className="shrink-0" />
-                    +91 9748088819
+                    +91  70443 99907
                   </a>
                 </li>
               </ul>
@@ -223,10 +223,10 @@ export default function Header() {
   <li className="secondary hidden min-[1368px]:flex items-center">
     <a 
       className="font-bold flex items-center gap-2 telnav text-[16px] text-[#4B4037] transition hover:text-[#B96B25]" 
-      href="tel:+919748088819"
+      href="tel:+91 70443 99907"
     >
       <span className="flex items-center text-[16px] text-[#4B4037] hover:text-[#B96B25]"><FaPhone /></span>
-      +91 9748088819
+      +91  70443 99907
     </a>
   </li>
   <li>
